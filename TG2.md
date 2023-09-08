@@ -1,0 +1,6 @@
+![Captura de Tela 2023-09-08 às 11 35 37](https://github.com/KarinaKim05/TG0/assets/142802660/2ea2d042-115e-46ed-8c5e-5999a8790948)
+![Captura de Tela 2023-09-08 às 11 35 54](https://github.com/KarinaKim05/TG0/assets/142802660/80490dc5-dc5c-48a9-a23c-b2255a2b0489)
+![Captura de Tela 2023-09-08 às 11 36 07](https://github.com/KarinaKim05/TG0/assets/142802660/5c34cfaf-880c-4f52-8eb0-7a3b8f8c7a5c)
+![Captura de Tela 2023-09-08 às 11 36 18](https://github.com/KarinaKim05/TG0/assets/142802660/7cfed495-5da8-4248-a399-2498cbc8afc6)
+![Captura de Tela 2023-09-08 às 11 36 25](https://github.com/KarinaKim05/TG0/assets/142802660/08913ecf-de09-4654-90ec-3ca3658f2a16)
+[Especificação.xlsx](https://github.com/KarinaKim05/TG0/files/12560933/Especificacao.xlsx)
