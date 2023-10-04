@@ -20,4 +20,5 @@ Usuário.
 Relacionamento de comunicação.
 
 [Trip Plan.pdf](https://github.com/KarinaKim05/TG0/files/12810809/Trip.Plan.pdf)
+![Captura de Tela 2023-10-04 às 20 22 33](https://github.com/KarinaKim05/TG0/assets/142802660/6f074c36-feba-4dc8-9f61-3d5d60d13418)
 
