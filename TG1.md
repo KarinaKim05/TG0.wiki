@@ -19,5 +19,5 @@ Usuário.
 **Relacionamentos: **
 Relacionamento de comunicação.
 
-![Captura de Tela 2023-09-08 às 11 34 06](https://github.com/KarinaKim05/TG0/assets/142802660/c5643730-a4a8-4c09-b33b-3ec25f463572)
+[Trip Plan.pdf](https://github.com/KarinaKim05/TG0/files/12810809/Trip.Plan.pdf)
 
